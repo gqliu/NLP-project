@@ -1,0 +1,37 @@
+Using device: cuda
+Loading and cleaning data...
+Training Word2Vec (dim=64)...
+Pretrained vectors found for 8660/8664 tokens.
+Training Word2Vec (dim=64)...
+Pretrained vectors found for 8905/8909 tokens.
+Vocab size: Source=8664, Target=8909
+Starting training...
+Best model saved at Epoch 1
+Epoch 01 | Train Loss: 6.9375 | Val Loss: 6.1205
+Epoch 02 | Train Loss: 6.5393 | Val Loss: 6.1399
+Best model saved at Epoch 3
+Epoch 03 | Train Loss: 6.4842 | Val Loss: 6.0489
+Epoch 04 | Train Loss: 6.4523 | Val Loss: 6.0697
+Epoch 05 | Train Loss: 6.4357 | Val Loss: 6.0817
+Epoch 06 | Train Loss: 6.4146 | Val Loss: 6.0964
+Epoch 07 | Train Loss: 6.3861 | Val Loss: 6.1645
+Epoch 08 | Train Loss: 6.3670 | Val Loss: 6.1667
+Epoch 09 | Train Loss: 6.3502 | Val Loss: 6.1023
+Epoch 10 | Train Loss: 6.3269 | Val Loss: 6.1491
+Epoch 11 | Train Loss: 6.2997 | Val Loss: 6.1463
+Epoch 12 | Train Loss: 6.2549 | Val Loss: 6.1726
+Epoch 13 | Train Loss: 6.2205 | Val Loss: 6.1923
+Epoch 14 | Train Loss: 6.1821 | Val Loss: 6.1512
+Epoch 15 | Train Loss: 6.1464 | Val Loss: 6.1256
+Epoch 16 | Train Loss: 6.1151 | Val Loss: 6.1143
+Epoch 17 | Train Loss: 6.0657 | Val Loss: 6.1571
+Epoch 18 | Train Loss: 6.0286 | Val Loss: 6.1615
+Epoch 19 | Train Loss: 5.9814 | Val Loss: 6.0989
+Epoch 20 | Train Loss: 5.9382 | Val Loss: 6.1599
+
+Final evaluation on Test Set...
+Test Loss: 5.9123
+Final Evaluation Results:
+Beam Width 1 | BLEU Score: 0.73
+Beam Width 3 | BLEU Score: 0.70
+Beam Width 5 | BLEU Score: 0.69

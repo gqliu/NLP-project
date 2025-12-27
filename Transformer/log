@@ -1,0 +1,193 @@
+GPU : NVIDIA H100 80GB HBM3
+
+====================
+Experiment: Baseline | Device : cuda
+====================
+Epoch 01 | Train Loss: 8.4334 | Val Loss: 7.1344
+  --> Saved the best model (epoch : 0)
+Epoch 02 | Train Loss: 7.5297 | Val Loss: 6.5494
+  --> Saved the best model (epoch : 1)
+Epoch 03 | Train Loss: 6.9174 | Val Loss: 6.1433
+  --> Saved the best model (epoch : 2)
+Epoch 04 | Train Loss: 6.5127 | Val Loss: 5.9422
+  --> Saved the best model (epoch : 3)
+Epoch 05 | Train Loss: 6.3296 | Val Loss: 5.9162
+  --> Saved the best model (epoch : 4)
+Epoch 06 | Train Loss: 6.2368 | Val Loss: 5.8973
+  --> Saved the best model (epoch : 5)
+Epoch 07 | Train Loss: 6.1599 | Val Loss: 5.8373
+  --> Saved the best model (epoch : 6)
+Epoch 08 | Train Loss: 6.0808 | Val Loss: 5.7700
+  --> Saved the best model (epoch : 7)
+Epoch 09 | Train Loss: 5.9972 | Val Loss: 5.7504
+  --> Saved the best model (epoch : 8)
+Epoch 10 | Train Loss: 5.9128 | Val Loss: 5.7160
+  --> Saved the best model (epoch : 9)
+Epoch 11 | Train Loss: 5.8428 | Val Loss: 5.7021
+  --> Saved the best model (epoch : 10)
+Epoch 12 | Train Loss: 5.7691 | Val Loss: 5.7057
+Epoch 13 | Train Loss: 5.7010 | Val Loss: 5.6343
+  --> Saved the best model (epoch : 12)
+Epoch 14 | Train Loss: 5.6179 | Val Loss: 5.6397
+Epoch 15 | Train Loss: 5.5237 | Val Loss: 5.6407
+Epoch 16 | Train Loss: 5.4374 | Val Loss: 5.6087
+  --> Saved the best model (epoch : 15)
+Epoch 17 | Train Loss: 5.3436 | Val Loss: 5.6026
+  --> Saved the best model (epoch : 16)
+Epoch 18 | Train Loss: 5.2578 | Val Loss: 5.5624
+  --> Saved the best model (epoch : 17)
+Epoch 19 | Train Loss: 5.1704 | Val Loss: 5.5963
+Epoch 20 | Train Loss: 5.0789 | Val Loss: 5.5873
+Training time : 54.90322685241699 seconds
+
+Loading the beat model and evaluate on testset...
+
+results [Baseline]:
+- Final Loss on Testset: 5.2173
+- Final TEST BLEU: 0.75
+- Saved model to best_model_baseline.pth
+
+====================
+Experiment: Batch_128 | Device : cuda
+====================
+Epoch 01 | Train Loss: 8.8260 | Val Loss: 7.7196
+  --> Saved the best model (epoch : 0)
+Epoch 02 | Train Loss: 8.0332 | Val Loss: 7.1844
+  --> Saved the best model (epoch : 1)
+Epoch 03 | Train Loss: 7.7044 | Val Loss: 6.8981
+  --> Saved the best model (epoch : 2)
+Epoch 04 | Train Loss: 7.3676 | Val Loss: 6.5544
+  --> Saved the best model (epoch : 3)
+Epoch 05 | Train Loss: 7.0167 | Val Loss: 6.3381
+  --> Saved the best model (epoch : 4)
+Epoch 06 | Train Loss: 6.7130 | Val Loss: 6.0869
+  --> Saved the best model (epoch : 5)
+Epoch 07 | Train Loss: 6.4925 | Val Loss: 5.9827
+  --> Saved the best model (epoch : 6)
+Epoch 08 | Train Loss: 6.3667 | Val Loss: 5.9324
+  --> Saved the best model (epoch : 7)
+Epoch 09 | Train Loss: 6.3004 | Val Loss: 5.9235
+  --> Saved the best model (epoch : 8)
+Epoch 10 | Train Loss: 6.2412 | Val Loss: 5.8537
+  --> Saved the best model (epoch : 9)
+Epoch 11 | Train Loss: 6.1919 | Val Loss: 5.7884
+  --> Saved the best model (epoch : 10)
+Epoch 12 | Train Loss: 6.1454 | Val Loss: 5.8180
+Epoch 13 | Train Loss: 6.1005 | Val Loss: 5.8270
+Epoch 14 | Train Loss: 6.0522 | Val Loss: 5.7724
+  --> Saved the best model (epoch : 13)
+Epoch 15 | Train Loss: 5.9954 | Val Loss: 5.7738
+Epoch 16 | Train Loss: 5.9403 | Val Loss: 5.7200
+  --> Saved the best model (epoch : 15)
+Epoch 17 | Train Loss: 5.8964 | Val Loss: 5.7186
+  --> Saved the best model (epoch : 16)
+Epoch 18 | Train Loss: 5.8449 | Val Loss: 5.7010
+  --> Saved the best model (epoch : 17)
+Epoch 19 | Train Loss: 5.7984 | Val Loss: 5.6599
+  --> Saved the best model (epoch : 18)
+Epoch 20 | Train Loss: 5.7505 | Val Loss: 5.6664
+Training time : 43.12534022331238 seconds
+
+Loading the beat model and evaluate on testset...
+
+results [Batch_128]:
+- Final Loss on Testset: 5.3867
+- Final TEST BLEU: 0.84
+- Saved model to best_model_batch_128.pth
+
+====================
+Experiment: SmallScale | Device : cuda
+====================
+Epoch 01 | Train Loss: 8.8386 | Val Loss: 7.8846
+  --> Saved the best model (epoch : 0)
+Epoch 02 | Train Loss: 7.9706 | Val Loss: 7.1520
+  --> Saved the best model (epoch : 1)
+Epoch 03 | Train Loss: 7.2888 | Val Loss: 6.3764
+  --> Saved the best model (epoch : 2)
+Epoch 04 | Train Loss: 6.6653 | Val Loss: 5.9261
+  --> Saved the best model (epoch : 3)
+Epoch 05 | Train Loss: 6.3448 | Val Loss: 5.8440
+  --> Saved the best model (epoch : 4)
+Epoch 06 | Train Loss: 6.2056 | Val Loss: 5.7538
+  --> Saved the best model (epoch : 5)
+Epoch 07 | Train Loss: 6.1016 | Val Loss: 5.7223
+  --> Saved the best model (epoch : 6)
+Epoch 08 | Train Loss: 5.9929 | Val Loss: 5.6750
+  --> Saved the best model (epoch : 7)
+Epoch 09 | Train Loss: 5.8853 | Val Loss: 5.6290
+  --> Saved the best model (epoch : 8)
+Epoch 10 | Train Loss: 5.7665 | Val Loss: 5.6192
+  --> Saved the best model (epoch : 9)
+Epoch 11 | Train Loss: 5.6433 | Val Loss: 5.5724
+  --> Saved the best model (epoch : 10)
+Epoch 12 | Train Loss: 5.5162 | Val Loss: 5.5413
+  --> Saved the best model (epoch : 11)
+Epoch 13 | Train Loss: 5.3797 | Val Loss: 5.5095
+  --> Saved the best model (epoch : 12)
+Epoch 14 | Train Loss: 5.2483 | Val Loss: 5.4757
+  --> Saved the best model (epoch : 13)
+Epoch 15 | Train Loss: 5.1062 | Val Loss: 5.4556
+  --> Saved the best model (epoch : 14)
+Epoch 16 | Train Loss: 4.9690 | Val Loss: 5.4112
+  --> Saved the best model (epoch : 15)
+Epoch 17 | Train Loss: 4.8238 | Val Loss: 5.4291
+Epoch 18 | Train Loss: 4.6727 | Val Loss: 5.4046
+  --> Saved the best model (epoch : 17)
+Epoch 19 | Train Loss: 4.5233 | Val Loss: 5.4417
+Epoch 20 | Train Loss: 4.3688 | Val Loss: 5.4196
+Training time : 37.44823503494263 seconds
+
+Loading the beat model and evaluate on testset...
+
+results [SmallScale]:
+- Final Loss on Testset: 5.1620
+- Final TEST BLEU: 0.64
+- Saved model to best_model_smallscale.pth
+
+====================
+Experiment: RMSNorm | Device : cuda
+====================
+Epoch 01 | Train Loss: 8.4954 | Val Loss: 7.2429
+  --> Saved the best model (epoch : 0)
+Epoch 02 | Train Loss: 7.5514 | Val Loss: 6.6270
+  --> Saved the best model (epoch : 1)
+Epoch 03 | Train Loss: 6.9011 | Val Loss: 6.1604
+  --> Saved the best model (epoch : 2)
+Epoch 04 | Train Loss: 6.4573 | Val Loss: 6.0051
+  --> Saved the best model (epoch : 3)
+Epoch 05 | Train Loss: 6.2876 | Val Loss: 5.8792
+  --> Saved the best model (epoch : 4)
+Epoch 06 | Train Loss: 6.1894 | Val Loss: 5.8124
+  --> Saved the best model (epoch : 5)
+Epoch 07 | Train Loss: 6.1074 | Val Loss: 5.8117
+  --> Saved the best model (epoch : 6)
+Epoch 08 | Train Loss: 6.0193 | Val Loss: 5.7704
+  --> Saved the best model (epoch : 7)
+Epoch 09 | Train Loss: 5.9330 | Val Loss: 5.7868
+Epoch 10 | Train Loss: 5.8521 | Val Loss: 5.7261
+  --> Saved the best model (epoch : 9)
+Epoch 11 | Train Loss: 5.7631 | Val Loss: 5.6829
+  --> Saved the best model (epoch : 10)
+Epoch 12 | Train Loss: 5.6699 | Val Loss: 5.6595
+  --> Saved the best model (epoch : 11)
+Epoch 13 | Train Loss: 5.5685 | Val Loss: 5.6526
+  --> Saved the best model (epoch : 12)
+Epoch 14 | Train Loss: 5.4609 | Val Loss: 5.6172
+  --> Saved the best model (epoch : 13)
+Epoch 15 | Train Loss: 5.3437 | Val Loss: 5.5785
+  --> Saved the best model (epoch : 14)
+Epoch 16 | Train Loss: 5.2302 | Val Loss: 5.5361
+  --> Saved the best model (epoch : 15)
+Epoch 17 | Train Loss: 5.1157 | Val Loss: 5.5553
+Epoch 18 | Train Loss: 4.9893 | Val Loss: 5.5377
+Epoch 19 | Train Loss: 4.8812 | Val Loss: 5.4913
+  --> Saved the best model (epoch : 18)
+Epoch 20 | Train Loss: 4.7542 | Val Loss: 5.5439
+Training time : 62.3609676361084 seconds
+
+Loading the beat model and evaluate on testset...
+
+results [RMSNorm]:
+- Final Loss on Testset: 5.1895
+- Final TEST BLEU: 0.81
+- Saved model to best_model_rmsnorm.pth
